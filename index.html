@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio Pessoal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Meu Portfólio</h1>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre mim</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SOBRE MIM -->
+    <section id="sobre">
+      <h2>Sobre mim</h2>
+      <p>Olá! Meu nome é João, sou apaixonado por tecnologia, programação e design. Gosto de aprender coisas novas e compartilhar conhecimento.</p>
+      <p>Meus hobbies incluem: jogos, leitura, música e viagens.</p>
+      <img src="minhafoto.jpg" alt="Minha foto" class="perfil">
+    </section>
+
+    <!-- FORMAÇÃO -->
+    <section id="formacao">
+      <h2>Formação Acadêmica e Idiomas</h2>
+      <h3>Formação</h3>
+      <ul>
+        <li>Excell avançado Senai</li>
+      </ul>
+      <h3>Idiomas</h3>
+      <ul>
+        <li>Português - Nativo</li>
+      </ul>
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section id="portfolio">
+      <h2>Portfólio</h2>
+      <p>Aqui estão alguns dos meus trabalhos:</p>
+      <div class="galeria">
+        <a href="https://github.com/Eaejotave/trabalhoads" target="_blank">Projeto 1</a>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato">
+      <h2>Contato</h2>
+      <form id="form-contato">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" required>
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" rows="5" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 João - Todos os direitos reservados</p>
+  </footer>
+
+  <script>
+    // JS simples para alerta no envio do formulário
+    document.getElementById('form-contato').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Mensagem enviada com sucesso!');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
